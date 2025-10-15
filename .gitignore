@@ -1,0 +1,9 @@
+.vscode/
+app/__pycache__/
+app/static/
+app/.vscode/
+app/models/
+app/*.pkl
+model/
+streamlit/__pycache__/
+streamlit/model.h5
